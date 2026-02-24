@@ -1,0 +1,31 @@
+.navbar-style {
+  background-color: rgb(220, 176, 118)
+}
+
+.logo-img-style {
+  height: 70px;
+  width: 70px;
+}
+
+.logo-text-style {
+  margin: -21px 0px 0px 70px;
+}
+
+* {
+  font-family: 'Times New Roman', Times, serif;
+}
+
+main {
+  min-height: 80vh;
+}
+
+marquee {
+  margin-top: 1rem;
+  font-size: 1rem;
+}
+
+tr,
+td {
+  text-align: center;
+
+}
